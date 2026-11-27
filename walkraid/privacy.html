@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WalkRaid – Privacy Policy</title>
+<style>
+  body{margin:0;background:#000;color:#e8e8ea;font:16px/1.6 -apple-system,Segoe UI,Roboto,Inter,sans-serif}
+  main{max-width:760px;margin:0 auto;padding:48px 22px 80px}
+  h1{font-size:34px;margin:0 0 4px;background:linear-gradient(90deg,#4FB3FF,#8B7CF6,#F5A3E8);-webkit-background-clip:text;color:transparent}
+  h2{font-size:20px;margin:34px 0 8px;color:#fff}
+  .muted{color:#8e8e93}
+  li{margin:6px 0}
+  a{color:#4FB3FF}
+  .card{background:linear-gradient(#1a1a1f,#0d0d10);border:1px solid #ffffff14;border-radius:18px;padding:16px 18px;margin-top:16px}
+</style>
+</head>
+<body><main>
+<h1>WalkRaid Privacy Policy</h1>
+<p class="muted">Effective 27 November 2026 · App: WalkRaid (com.walkraid.app) · Developer: Naveenhariharan Y, Salem, Tamil Nadu, India</p>
+
+<p>WalkRaid is a walking game: you walk loops in the real world to capture territory on a shared map. This policy explains what data the app uses, why, and the choices you have.</p>
+
+<h2>1. Data we collect</h2>
+<ul>
+  <li><b>Account:</b> email address, username, password (stored only as a secure hash by Firebase Authentication) or Google Sign-In, first name and optional last name, gender (you may choose "Prefer not to say"), date of birth, game server region and an optional profile photo and bio.</li>
+  <li><b>Precise location:</b> only while you have started a raid (including when the screen is off, via a visible "raid in progress" notification). Used to draw your route and calculate captured territory. Location is <b>not</b> collected when no raid is running.</li>
+  <li><b>Fitness data:</b> step count (phone step sensor) and estimated calories during a raid. If you choose <i>Connect Google Fit / Health Connect</i>, the app reads today's steps and active calories, and writes each finished raid as a walking/biking workout with distance and calories. You can revoke this any time in Health Connect.</li>
+  <li><b>Game data:</b> captured territories, raid distance/duration, XP, coins, achievements, leaderboard stats, clubs, lobbies, rival choice.</li>
+  <li><b>Social content:</b> posts and photos you share, likes, comments, friend requests, friends, followers and following lists.</li>
+  <li><b>Activity status &amp; profile views:</b> when you last used the app (shown to others as "Active now" / "Active 5m ago"), and which raiders opened your profile (only you can see the list of your viewers; others see only the total count).</li>
+  <li><b>Private messages:</b> end-to-end encrypted (see section 4). We cannot read them.</li>
+  <li><b>Device data:</b> notification token for game alerts; crash/diagnostic logs from Google Firebase.</li>
+</ul>
+
+<h2>2. How we use it</h2>
+<ul>
+  <li>To run the game: show your route, capture land, rank leaderboards, run clubs, lobbies and rivals.</li>
+  <li>To show other players your public game profile: username, level, territories (with your colour), public posts and public raid summaries. Route points inside your <b>Privacy Zones</b> are never shared.</li>
+  <li>To prevent cheating (unrealistic speeds/GPS jumps are flagged).</li>
+  <li>To send notifications you enable (territory attacks, rewards, friend requests).</li>
+  <li>To suggest people you may know (friends of your friends and people who follow you).</li>
+  <li>To let you sign in with your @username: the app looks up the email address linked to that username so the password can be checked. Your date of birth and gender are not displayed to other players in the app.</li>
+</ul>
+<p>We do <b>not</b> sell your data, show third-party ads, or use your data for advertising.</p>
+
+<h2>3. Who processes your data</h2>
+<p>Data is stored on Google Firebase (Authentication, Cloud Firestore, Cloud Messaging) in Google Cloud data centres. Maps are displayed with Google Maps. Walking routes for the "AI Route" feature are calculated by public OpenStreetMap routing services, which receive only map coordinates (no account information).</p>
+
+<h2>4. Security &amp; encryption</h2>
+<ul>
+  <li>All traffic between the app and our servers uses TLS encryption; Google encrypts stored data at rest.</li>
+  <li><b>Private chats are end-to-end encrypted</b> (X25519 key exchange + AES-256-GCM). Your private key stays in your phone's secure storage; only ciphertext is stored on the server.</li>
+  <li>Database access is restricted by security rules: only you can change your account; game interactions are limited to allowed fields.</li>
+</ul>
+
+<h2>5. Retention &amp; deletion</h2>
+<ul>
+  <li>Your data is kept while your account exists. Territories expire automatically if not defended.</li>
+  <li><b>Delete your account in the app:</b> Me → Settings → Account → <i>Delete account</i>. This removes your territories, username, profile details and chat key immediately and deletes your login.</li>
+  <li>You can also request deletion by email (below); we complete requests within 30 days. Step-by-step guide: <a href="delete-account.html">delete your account</a>. Anonymised aggregate statistics may remain.</li>
+</ul>
+
+<h2>6. Your choices</h2>
+<ul>
+  <li>Location, activity and notification permissions can be turned off in Android settings (the game needs location to raid).</li>
+  <li>Health Connect access can be revoked in the Health Connect app.</li>
+  <li>Use Privacy Zones to hide your route near home or work.</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>WalkRaid is not directed to children under 13 and we do not knowingly collect their data.</p>
+
+<h2>8. Changes &amp; contact</h2>
+<p>We will update this page if the policy changes. Questions or deletion requests:</p>
+<div class="card">📧 <a href="mailto:naveenhariharan953@gmail.com">naveenhariharan953@gmail.com</a></div>
+</main></body>
+</html>
